@@ -10,7 +10,7 @@ Validates tags of **character_desc_*.xml** according to the check marked boxes. 
 ## LTX QuickEdit
 Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _plugins\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
 
-Note that configs\environment and configs\scripts are ignored by this plugin.
+Note that configs\environment is ignored by this plugin.
 
 Related video: https://www.youtube.com/watch?v=OxWBv6_5Y3o&index=1&list=PL8LgZO9MiQtoPH-lGuaHf0Ons86NSzKFw
 
