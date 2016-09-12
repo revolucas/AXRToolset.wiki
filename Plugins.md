@@ -1,0 +1,29 @@
+## Core
+Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
+
+## DBTool
+For uncompressing/compressing _*.db_ files for use with _Call of Chernobyl_. It uses **xrCompress.exe** and **converter.exe** from the _Call of Pripyat SDK_.
+
+## CharDesc Validator
+Validates tags of **character_desc_*.xml** according to the check marked boxes. The input path must point directly to the folder containing these xml.
+
+## LTX QuickEdit
+Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _plugins\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
+
+## Trader Editor
+Allows you to edit the key-value pairs for the selected item section for the Buy/Sell conditions. Death drop settings can also be changed. The input directory is your Gamadata path in the main settings tab.
+
+This plugin also generates a **valid_item_list.txt** datamined from the input gamedata path, which can be useful for other things. A 'valid' item is an item that is non-quest, tradeable, cost > 0, has an inv_name field and is does not have '_mp' in the section name.
+
+## LTX Tidier
+Re-formats a directory of _.ltx_ files. It will remove duplicate entires and comments then re-arrange the sections and keys alphabetically. **WARNING**: It arranges sections alphabetically, this could cause issues with section inheritance if a section inherits from another section within the same _.ltx_.
+
+## Artefact Properties
+Generates a list of all artefacts data mined from the configs found in your Gamedata path defined in the main settings tab. It will display all non-zero valued parameters for protections and restoration properties.
+
+## Generate Mesh List
+Creates a list of all referenced meshes datamined from the input gamedata path by reading the '_visual_' fields. It will parse all configs as well as _all.spawn_.
+
+Then it will generate a list of all '_unused_' meshes. This means it can't find a _visual = <name>_ anywhere in the configs. If the '_Check existing textures that are used_' checkbox is checked, it will generate a _texture_list.txt_ which contains a list of all textures in-use by the used visuals; do realize that this feature will take quite a bit of time.
+
+**Note**: It does have some errors and generates a lot of <number>.ogf. But these can just be ignored. It also has an issue where top-level meshes can't seem to be recognized, like _meshes\stick_bred.ogf_. The pattern matching needs fixed, if someone knows of a better one, please pull request for it.
