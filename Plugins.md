@@ -10,6 +10,8 @@ Validates tags of **character_desc_*.xml** according to the check marked boxes. 
 ## LTX QuickEdit
 Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _plugins\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
 
+Related video: https://www.youtube.com/watch?v=OxWBv6_5Y3o&index=1&list=PL8LgZO9MiQtoPH-lGuaHf0Ons86NSzKFw
+
 ## Trader Editor
 Allows you to edit the key-value pairs for the selected item section for the Buy/Sell conditions. Death drop settings can also be changed. The input directory is your Gamadata path in the main settings tab.
 
