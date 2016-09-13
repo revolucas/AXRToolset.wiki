@@ -31,3 +31,6 @@ Creates a list of all referenced meshes datamined from the input gamedata path b
 Then it will generate a list of all '_unused_' meshes. This means it can't find a _visual = <name>_ anywhere in the configs. If the '_Check existing textures that are used_' checkbox is checked, it will generate a _texture_list.txt_ which contains a list of all textures in-use by the used visuals; do realize that this feature will take quite a bit of time.
 
 **Note**: It does have some errors and generates a lot of <number>.ogf. But these can just be ignored. It also has an issue where top-level meshes can't seem to be recognized, like _meshes\stick_bred.ogf_. The pattern matching needs fixed, if someone knows of a better one, please pull request for it.
+
+## Lua Syntax Check
+Scans a directory, recursively, for all _.lua_ and _.script_ files and tries to run them through _luac5.1.exe_ which will display any syntax errors into the debug console.
