@@ -4,9 +4,6 @@ Handles the loading of other plugins and loading Utils and Xray functions into t
 ## DBTool
 For uncompressing/compressing _*.db_ files for use with _Call of Chernobyl_. It uses **xrCompress.exe** and **converter.exe** from the _Call of Pripyat SDK_.
 
-## CharDesc Validator
-Validates tags of **character_desc_*.xml** according to the check marked boxes. The input path must point directly to the folder containing these xml.
-
 ## LTX QuickEdit
 Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _plugins\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
 
