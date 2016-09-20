@@ -4,6 +4,9 @@ Handles the loading of other plugins and loading Utils and Xray functions into t
 ## DBTool
 For uncompressing/compressing _*.db_ files for use with _Call of Chernobyl_. It uses **xrCompress.exe** and **converter.exe** from the _Call of Pripyat SDK_.
 
+## Converter
+A GUI for using the X-Ray Game Asset Converter (converter.exe) to convert OGF to .object, .skls and .bone formats, OGM to .skls format and DDS to TGA converter.
+
 ## LTX QuickEdit
 Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _scripts\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
 
