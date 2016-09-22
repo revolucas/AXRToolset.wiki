@@ -1,6 +1,9 @@
 ## Core
 Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
 
+## TextureCopy
+This plugin is designed to mass copy/rename textures. The first feature of this plugin is to copy and rename Call of Pripyat textures and rename them to the old SoC naming scheme according to the _texture_sync.txt_ in SDK. Which will allow the higher quality textures of CoP to be used on SoC levels.
+
 ## DBTool
 For uncompressing/compressing _*.db_ files for use with _Call of Chernobyl_. It uses **xrCompress.exe** and **converter.exe** from the _Call of Pripyat SDK_.
 
