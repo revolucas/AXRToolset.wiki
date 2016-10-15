@@ -1,6 +1,74 @@
 ## Core
 Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
 
+## THM Viewer
+This plugin allows you to list all the *.thm it finds recursively in a directory. This feature also allows you to right-click and edit a *.thm directly. Here are valid property names for each field, keep in mind these options are case sensitive, so enter them exactly as they appear here:
+
+Texture Type (Only one):
+* Image
+* CubeMap
+* BumpMap
+* NormalMap
+* Terrain
+
+Texture Flags (Accepts list separated by comma):
+* GenerateMipMaps
+* BinaryAlpha
+* AlphaBorder
+* ColorBorder
+* FadeToColor
+* FadeToAlpha
+* DitherColor
+* DitherEachMIPLevel
+* DiffuseDetail
+* ImplicitLighted
+* HasAlpha
+* BumpDetail
+
+Material Type (Only one):
+* OrenNayerBlin
+* BlinPhong
+* PhongMetal
+* OrenNayarMetal
+
+Bump Mode (Only one):
+* None
+* Use
+* UseParalax
+
+Texture Format (Only one):
+* DXT1
+* DXT1a
+* DXT3
+* DXT5
+* 4444
+* 1555
+* 565
+* RGB
+* RGBA
+* NVHS
+* NVHU
+* A8
+* L8
+* A8L8
+
+MIP Filter (Only one):
+* Box
+* Cubic
+* Point
+* Triangle
+* Quadratic
+* Advanced
+* Catrom
+* Mitchell
+* Gaussian
+* Sinc
+* Bessel
+* Hanning
+* Hamming
+* Blackman
+* Kaiser
+
 ## TextureCopy
 This plugin is designed to mass copy/rename textures. The first feature of this plugin is to copy Call of Pripyat textures and rename them to the old SoC naming scheme according to the _texture_sync.txt_ in SDK. Which will allow the higher quality textures of CoP to be used on SoC levels.
 
