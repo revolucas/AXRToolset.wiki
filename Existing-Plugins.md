@@ -2,7 +2,7 @@
 Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
 
 ## THM Viewer
-Currently, the THM Viewer plugin has three purposes:
+Currently, the THM Viewer plugin has three functionalities separated into three tabs:
 
 1. _THM Viewer_ tab allows you to list all the *.thm it finds recursively in a directory. You can filter the search results by All, Diffuse and Bump. Each column displays a specific property of the *.thm. Right-clicking will allow you to edit the properties. Clicking Accept will re-save the *.thm. Open *.DDS button will try to launch the dds with the default application. Copy will copy all the thm properties which will allow you to use the Paste button on other thms.
 
