@@ -2,7 +2,12 @@
 Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
 
 ## THM Viewer
-This plugin allows you to list all the *.thm it finds recursively in a directory. You can filter the search results by All, Diffuse, Bump or Missing THM. This feature also allows you to right-click and edit a *.thm directly. Here are valid property names for each field, keep in mind these options are case sensitive, so enter them exactly as they appear here:
+Currently, the THM Viewer plugin has three purposes:
+1. _THM Viewer_ tab allows you to list all the *.thm it finds recursively in a directory. You can filter the search results by All, Diffuse and Bump. Each column displays a specific property of the *.thm. Right-clicking will allow you to edit the properties. Clicking Accept will re-save the *.thm. Open *.DDS button will try to launch the dds with the default application. Copy will copy all the thm properties which will allow you to use the Paste button on other thms.
+2. _THM Verify_ tab allows you to scan the input folder for *.thm and *.dds. It can correct common errors in thms, like incorrect width, height, format, mipmap flag, texture type and incorrect pointer name to bumps. It's very important that you only use the **resync_bumpname** option while the input directory is set to the root texture directory. This option needs to determine relative path (ie. act\, mtl\, etc.) to figure out what the bump name should be.
+3. _THM Editor_ tab is similar to the THM Viewer tab, except it scans for *.dds recursively in the input directory. It will list it's matching *.thm in the column under the THM field. This allows the ability to find textures that have missing *.thm more easily.
+
+Here are valid property names for each field, keep in mind these options are case sensitive, so enter them exactly as they appear here:
 
 Texture Type (Only one):
 * Image
@@ -69,7 +74,7 @@ MIP Filter (Only one):
 * Blackman
 * Kaiser
 
-Not only does THM Viewer allow you to view and modify *.thms, it also has an advanced verification feature. It can correct common errors in thms, like incorrect width, height, format, mipmaps flag, texture type and incorrect pointer name to bumps. It's very important that you only use **resync_bumpname** while the input directory is set to the root texture directory. This option needs to determine relative path (ie. act\, mtl\, etc.) to figure out what the bump name should be.
+
 
 ## TextureCopy
 This plugin is designed to mass copy/rename textures. The first feature of this plugin is to copy Call of Pripyat textures and rename them to the old SoC naming scheme according to the _texture_sync.txt_ in SDK. Which will allow the higher quality textures of CoP to be used on SoC levels.
