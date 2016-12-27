@@ -1,5 +1,5 @@
-AXRToolset is an AutoHotkey & Lua-based scripting engine to utilizes a Graphical Interface to display
-scripted plugins that do various automated tasks.
+AXR Toolset is an AutoHotkey & Lua-based (LuaJIT 2) scripting platform that utilizes a Graphical User Interface to display
+scripted plugins which do various automated tasks. The Lua environment  is identical to that of the X-Ray engine, where each *.lua recursively found within the scripts directory becomes it's own table namespace. 
 
 See the side-bar for a list of plugins and their descriptions!
 
