@@ -89,7 +89,7 @@ For uncompressing/compressing _*.db_ files for use with _Call of Chernobyl_. It 
 A GUI for using the X-Ray Game Asset Converter (**converter.exe**) to convert OGF to .object, .skls and .bone formats, OGM to .skls format and DDS to TGA converter.
 
 ## LTX QuickEdit
-Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _scripts\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata.
+Allows you to quickly edit key-value pairs of sections filtered by a selected filters. You can easily create and add your own filters to _scripts\ltx_quickedit\filters_. The input directory is searched recursively and doesn't have to be the absolute path to your unpacked gamedata. The Pattern Matching edit field allows you to use lua pattern matching to filter the results. For tutorials on pattern matching see here: http://wowwiki.wikia.com/wiki/Pattern_matching
 
 Note that configs\environment is ignored by this plugin.
 
