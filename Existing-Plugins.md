@@ -115,3 +115,10 @@ Then it will generate a list of all '_unused_' meshes. This means it can't find 
 
 ## Lua Syntax Check
 Scans a directory, recursively, for all _.lua_ and _.script_ files and tries to run them through _luac5.1.exe_ which will display any syntax errors into the debug console.
+
+## ImageMagick
+Mogrify is a command line tool part of the [ImageMagick](http://www.imagemagick.org/) family: 
+
+Mogrify tool will iterate the input directory and copy to output directory then run mogrify on the *.dds file. You can specify command line options in the edit box. See [here](http://www.imagemagick.org/script/mogrify.php) for a list of options. It is slightly faster to use the same path for input and output directory but make sure you have backups in case of mistakes!
+
+The Pattern Matching edit field allows you to use lua pattern matching to filter which *.dds files are manipulated. For tutorials on pattern matching see here: http://wowwiki.wikia.com/wiki/Pattern_matching
