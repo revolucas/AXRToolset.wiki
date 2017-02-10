@@ -1,6 +1,8 @@
 ## OGF Viewer
 Allows one to edit and save properties contain in a *.ogf file. Only supports CS/CoP format.
 
+Related video: https://www.youtube.com/watch?v=Hyd_GdwJFWA
+
 ## Level Viewer
 
 1. _Level Shaders_ tab allows you to edit shader references in 'level' files. If there are too many references they won't display. But you can export these reference to an easy-to-edit ini file then import it after making your changes.
