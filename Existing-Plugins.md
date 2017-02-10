@@ -1,6 +1,13 @@
 ## Core
 Handles the loading of other plugins and loading Utils and Xray functions into the global namepace table. It sets up the log, debugger command window and _settings.ini_.
 
+## OGF Viewer
+Allows one to edit and save properties contain in a *.ogf file. Only supports CS/CoP format.
+
+## Level Viewer
+
+1. _Level Shaders_ tab allows you to edit shader references in 'level' files. If there are too many references they won't display. But you can export these reference to an easy-to-edit ini file then import it after making your changes.
+
 ## THM Viewer
 Currently, the THM Viewer plugin has three functionalities separated into three tabs:
 
