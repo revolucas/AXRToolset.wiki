@@ -128,3 +128,16 @@ Convert.exe is a command line tool part of the [ImageMagick](http://www.imagemag
 Convert tool will iterate the input directory and copy to output directory then run convert on the *.dds file. You can specify command line options in the edit box. See [here](http://www.imagemagick.org/script/convert.php) for a list of options. It is slightly faster to use the same path for input and output directory but make sure you have backups in case of mistakes! Make sure the pattern matching field is empty if you want to manipulate all DDS files in the input directory.
 
 The Pattern Matching edit field allows you to use lua pattern matching to filter which *.dds files are manipulated. For tutorials on pattern matching see here: http://wowwiki.wikia.com/wiki/Pattern_matching
+
+You can use the following options when writing dds files:
+* dds:compression
+** dxt5 (Write the file in the dxt5 format, this is the default value)
+dxt1 (Write the file in the dxt1 format, this will be used automatically when the image has no transparency)
+none (Write the file without compression)
+* dds:cluster-fit
+true (Use a slow but very high quality compression method)
+false (Use the range-fit compression method, this is the default)
+* dds:weight-by-alpha
+true (Weight the colour by alpha during cluster fit)
+false (This is the default value)
+* dds:mipmaps
