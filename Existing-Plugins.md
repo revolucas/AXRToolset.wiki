@@ -130,14 +130,16 @@ Convert tool will iterate the input directory and copy to output directory then 
 The Pattern Matching edit field allows you to use lua pattern matching to filter which *.dds files are manipulated. For tutorials on pattern matching see here: http://wowwiki.wikia.com/wiki/Pattern_matching
 
 You can use the following options when writing dds files:
-* dds:compression
-** dxt5 (Write the file in the dxt5 format, this is the default value)
-dxt1 (Write the file in the dxt1 format, this will be used automatically when the image has no transparency)
-none (Write the file without compression)
-* dds:cluster-fit
-true (Use a slow but very high quality compression method)
-false (Use the range-fit compression method, this is the default)
-* dds:weight-by-alpha
-true (Weight the colour by alpha during cluster fit)
-false (This is the default value)
-* dds:mipmaps
+### dds:compression=[option]
+* dxt5 (Write the file in the dxt5 format, this is the default value)
+* dxt1 (Write the file in the dxt1 format, this will be used automatically when the image has no transparency)
+* none (Write the file without compression)
+### dds:cluster-fit=[option]
+* true (Use a slow but very high quality compression method)
+* false (Use the range-fit compression method, this is the default)
+### dds:weight-by-alpha=[option]
+* true (Weight the colour by alpha during cluster fit)
+* false (This is the default value)
+### dds:mipmaps=[option]
+* number (number of mipmaps ie. dds:mipmaps=5)
+* 0 (will disable writing mipmaps in output)
